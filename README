@@ -1,0 +1,38 @@
+# Contact Management System
+
+A simple Python command-line program to **add, view, search, update, and delete contacts**.  
+This beginner-friendly project helps you practice core Python concepts like loops, lists, dictionaries, and user input handling.
+
+---
+
+## 🧠 Description
+This program allows you to manage a contact list directly from the terminal.  
+Each contact record stores essential details such as **name, age, gender, and ID**.  
+
+You can:
+- Add new contacts  
+- View all saved contacts  
+- Search for a contact by name or ID  
+- Update existing contact information  
+- Delete contacts  
+- Exit the program safely  
+
+---
+
+## 💻 Features
+✅ Add new contacts dynamically  
+✅ View all contacts in an organized format  
+✅ Search contacts by name or ID  
+✅ Update existing contact info  
+✅ Delete unwanted contacts  
+✅ Loop-based menu system for continuous use  
+
+---
+
+## ⚙️ How to Run
+1. Make sure you have **Python 3.7+** installed.  
+2. Save the script as `contact_management_system.py`.  
+3. Run it in your terminal or command prompt:
+   ```bash
+   open your bash(cmd) navigate where the game is using cd .... once you are in the directory where the game is use py or python(version installed) contact_management_system.py
+
